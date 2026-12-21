@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — ARSENAL</title>
+
+  <!-- Подключаем крутые шрифты: Oswald (для мощных заголовков) и Montserrat (для интерфейса) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Подключаем отдельный файл стилей -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/modal.css">
+</head>
+<body>
+  <header class="catalog-head">
+    <a href="index.html">← Главная</a>
+    <button class="btn-primary" data-open-modal aria-haspopup="dialog">Консультация</button>
+  </header>
+  <main class="catalog-page">
+    <h1>Каталог</h1>
+    <div class="categories">
+      <a href="index.html#products">
+        <img src="images/oruzhie-kitayskiy-ak-47.webp" alt="">
+        <h2>Карабины <span>→</span></h2>
+      </a>
+      <a href="index.html#magazines">
+        <img src="images/ammo.jpg" alt="">
+        <h2>Обоймы <span>→</span></h2>
+      </a>
+      <a href="index.html#accessories">
+        <img src="images/tuning.jpg" alt="">
+        <h2>Обвесы <span>→</span></h2>
+      </a>
+    </div>
+    <a class="btn-secondary" href="index.html#catalog">Поиск по каталогу →</a>
+  </main>
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

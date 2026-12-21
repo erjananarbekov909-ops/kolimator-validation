@@ -1,0 +1,112 @@
+html.consult-open {
+  overflow: hidden;
+}
+
+.consult {
+  margin: auto;
+  width: min(440px, 92vw);
+  max-height: 90dvh;
+  padding: 0;
+  background: var(--bg-card-solid);
+  color: var(--text-main);
+  border: 0;
+  border-radius: 20px;
+  box-shadow: 0 24px 90px #0009;
+}
+
+.consult::backdrop {
+  background: rgba(5, 6, 8, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.consult-body {
+  position: relative;
+  padding: clamp(20px, 5vw, 34px);
+  border-top: 4px solid var(--accent-orange);
+}
+
+.consult-close {
+  position: absolute;
+  top: 9px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  font-size: 28px;
+  border-radius: 50%;
+}
+
+.consult-close:hover {
+  background: #ffffff14;
+}
+
+.consult-brand {
+  color: var(--accent-orange);
+  font-size: 10px;
+  letter-spacing: 1px;
+  padding-right: 30px;
+}
+
+.consult h2 {
+  font: 600 clamp(26px, 6vw, 36px) var(--font-display);
+  margin: 8px 0 22px;
+}
+
+.consult label {
+  display: block;
+  font-size: 13px;
+}
+
+.consult input {
+  display: block;
+  margin-top: 6px;
+  font-size: 16px;
+}
+
+.consult .btn-primary {
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.mobile-consult {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .mobile-consult {
+    display: inline-flex;
+  }
+}
+
+/* Сообщения под полями формы */
+.consult .form-input {
+  margin: 5px 0 0;
+  display: block;
+  font-size: 16px;
+  resize: vertical;
+}
+
+.consult .form-input[aria-invalid="true"] {
+  border-color: #ff8978;
+}
+
+.consult .form-input:focus-visible {
+  outline: 2px solid var(--accent-orange);
+  outline-offset: 2px;
+}
+
+.field-error {
+  margin: 4px 0 12px;
+  color: #ffab9f;
+  font-size: 13px;
+}
+
+#requestStatus:not(:empty) {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.consult button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
